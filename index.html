@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Basanta</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    background: radial-gradient(circle,#111,#000);
+    color:white;
+    font-family: 'Courier New', monospace;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.container{
+    padding:20px;
+}
+
+img{
+    width:260px;
+    border-radius:20px;
+    box-shadow:0 0 25px gold;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{ box-shadow:0 0 15px gold; }
+    to{ box-shadow:0 0 35px red; }
+}
+
+h1{
+    font-size:32px;
+    margin-top:15px;
+    color:gold;
+}
+
+#typewriter{
+    font-size:18px;
+    margin-top:15px;
+    min-height:60px;
+}
+
+audio{
+    margin-top:20px;
+    width:100%;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <img src="Rupjyoti.jpg" alt="Basanta Bordoloi">
+
+    <h1>🎂 Happy Birthday 🎉</h1>
+    <h1>Rupjyoti Bora 🖤</h1>
+
+    <div id="typewriter"></div>
+
+    <audio controls autoplay loop>
+        <source src="rahman.mp3" type="audio/mpeg">
+    </audio>
+
+    <p style="font-size:14px; margin-top:10px;">
+        🔥 Bhirse Happy Birthday Dost 🔥
+    </p>
+
+</div>
+
+<script>
+const text = 
+"Bhai Rupjyoti 💪🔥\n\
+Tumhari zindagi hamesha power, respect aur success se bhari rahe.\n\
+Keep shining, keep ruling 👑";
+
+let i = 0;
+const speed = 50;
+
+function typeWriter() {
+  if (i < text.length) {
+    document.getElementById("typewriter").innerHTML += 
+      text.charAt(i) === "\n" ? "<br>" : text.charAt(i);
+    i++;
+    setTimeout(typeWriter, speed);
+  }
+}
+
+typeWriter();
+</script>
+
+</body>
+</html>
